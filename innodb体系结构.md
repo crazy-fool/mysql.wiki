@@ -1,4 +1,4 @@
-### 1、MySQL体系结构
+ 1、MySQL体系结构
 ![](http://a2.qpic.cn/psb?/V14EGSbs4eQiTA/pgz.ZtNnXUsqfl2W.6G2yZ2Jc9xQCmVcBPh8Z*o5Cms!/b/dKMAAAAAAAAA&bo=lwOJApcDiQIDCSw!&rf=viewer_4)
 
  1. Connectors(连接器)：指不同语言（PHP/Perl/Python/Ruby）中与SQL的交互
